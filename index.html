@@ -9,21 +9,20 @@
   <meta name="keywords" content="comidas en Km 8, viandas en Km 8, comidas rápidas Guaymallén, comidas rápidas Maipú, pizzas, lomos, hamburguesas, sándwiches de milanesa, pastel de papa, salchipapas, empanadas, pasteles fritos">
   <meta name="theme-color" content="#171717">
   <title>La Marce | Comidas rápidas y viandas en Km 8, Guaymallén</title>
-  <!-- OPEN GRAPH -->
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_AR">
-<meta property="og:site_name" content="La Marce">
-<meta property="og:title" content="La Marce | Menú y comidas rápidas en Km 8">
-<meta property="og:description" content="Consultá nuestro menú, conocé los precios y disfrutá de nuestras comidas rápidas en Km 8, Mendoza.">
-<meta property="og:url" content="https://danielvidela.github.io/la-marce/">
-<meta property="og:image" content="https://danielvidela.github.io/la-marce/img/logo_la_marce.png">
-<meta property="og:image:alt" content="Logo de La Marce - Comidas rápidas">
 
-<!-- WHATSAPP Y REDES SOCIALES -->
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="La Marce | Menú en Km 8">
-<meta name="twitter:description" content="Conocé nuestro menú y consultá los precios.">
-<meta name="twitter:image" content="https://danielvidela.github.io/la-marce/img/logo_la_marce.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="La Marce">
+  <meta property="og:title" content="La Marce | Menú y comidas rápidas en Km 8">
+  <meta property="og:description" content="Consultá nuestro menú, conocé los precios y disfrutá de nuestras comidas rápidas en Km 8, Mendoza.">
+  <meta property="og:url" content="https://danielvidela.github.io/la-marce/">
+  <meta property="og:image" content="https://danielvidela.github.io/la-marce/img/logo_la_marce.png">
+  <meta property="og:image:alt" content="Logo de La Marce - Comidas rápidas">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="La Marce | Menú en Km 8">
+  <meta name="twitter:description" content="Conocé nuestro menú y consultá los precios.">
+  <meta name="twitter:image" content="https://danielvidela.github.io/la-marce/img/logo_la_marce.png">
 
   <link rel="canonical" href="https://danielvidela.github.io/la-marce/">
   <link rel="icon" type="image/png" href="img/logo_la_marce.png">
@@ -36,7 +35,6 @@
   <link rel="stylesheet" href="css/style.css">
 
   <style>
-    /* Aire lateral general en celulares para que nada quede pegado a los bordes */
     @media (max-width: 575.98px) {
       section .container,
       #topbar .container,
@@ -93,18 +91,8 @@
       background: #fff9ec;
       padding: 3px;
     }
-    .price-note-banner {
-      background: #fff8ea;
-      border-left: 4px solid #8b1e1a;
-      border-radius: 10px;
-      padding: 12px 16px;
-      font-size: 0.9rem;
-      color: #3b231e;
-      max-width: 760px;
-      margin: 0 auto 22px auto;
-    }
 
-    /* Fix bordes y proporciones en Nuestras Categorías */
+    /* Categorías */
     #category .catcard {
       display: flex !important;
       flex-direction: column;
@@ -127,19 +115,11 @@
       flex-shrink: 0;
       margin-bottom: 8px;
     }
-    #category .catnm {
-      font-size: 0.95rem;
-      line-height: 1.2;
-      text-align: center;
-    }
-    #category .catct {
-      font-size: 0.76rem;
-    }
+    #category .catnm { font-size: 0.95rem; line-height: 1.2; text-align: center; }
+    #category .catct { font-size: 0.76rem; }
 
-    /* Tarjetas del menú: 2 por fila compactas en celular, sin estirarse */
-    #menu #mgrid .mwrap[hidden] {
-      display: none !important;
-    }
+    /* Tarjetas del menú */
+    #menu #mgrid .mwrap[hidden] { display: none !important; }
     #menu #mgrid .mwrap .mcard {
       cursor: pointer;
       transition: transform 0.22s ease, box-shadow 0.22s ease;
@@ -172,18 +152,9 @@
       flex-direction: column;
       flex: 1;
     }
-    #menu #mgrid .mwrap .mcat {
-      font-size: 0.66rem !important;
-      margin-bottom: 2px !important;
-    }
-    #menu #mgrid .mwrap .mtit {
-      font-size: 0.92rem !important;
-      line-height: 1.2 !important;
-      margin-bottom: 4px !important;
-    }
-    #menu #mgrid .mwrap .mdesc {
-      display: none !important;
-    }
+    #menu #mgrid .mwrap .mcat { font-size: 0.66rem !important; margin-bottom: 2px !important; }
+    #menu #mgrid .mwrap .mtit { font-size: 0.92rem !important; line-height: 1.2 !important; margin-bottom: 4px !important; }
+    #menu #mgrid .mwrap .mdesc { display: none !important; }
     #menu #mgrid .mprice-box {
       display: flex;
       flex-direction: column;
@@ -202,22 +173,10 @@
       gap: 4px;
       flex-wrap: wrap;
     }
-    #menu #mgrid .price-size {
-      color: #5c4944;
-      font-weight: 500;
-    }
-    #menu #mgrid .price-val {
-      font-weight: 700;
-      color: #8b1e1a;
-      white-space: nowrap;
-    }
-    #menu #mgrid .price-val.chico {
-      color: #1f6f43;
-    }
-    #menu #mgrid .price-val.pendiente {
-      color: #8a6d1b;
-      font-weight: 600;
-    }
+    #menu #mgrid .price-size { color: #5c4944; font-weight: 500; }
+    #menu #mgrid .price-val { font-weight: 700; color: #8b1e1a; white-space: nowrap; }
+    #menu #mgrid .price-val.chico { color: #1f6f43; }
+    #menu #mgrid .price-val.pendiente { color: #8a6d1b; font-weight: 600; }
     #menu #mgrid .mwrap .mfoot {
       margin-top: auto !important;
       padding-top: 0 !important;
@@ -242,431 +201,226 @@
     }
 
     @media (min-width: 768px) {
-      #category .catimg {
-        width: 82px !important;
-        height: 82px !important;
-      }
-      #menu #mgrid .mwrap .mimg {
-        height: 215px !important;
-        min-height: 215px !important;
-        max-height: 215px !important;
-      }
-      #menu #mgrid .mwrap .mbody {
-        padding: 20px !important;
-      }
-      #menu #mgrid .mwrap .mcat {
-        font-size: 0.8rem !important;
-      }
-      #menu #mgrid .mwrap .mtit {
-        font-size: 1.3rem !important;
-        margin-bottom: 6px !important;
-      }
-      #menu #mgrid .mwrap .mdesc {
-        display: block !important;
-        font-size: 0.92rem;
-        line-height: 1.4;
-        margin-bottom: 10px;
-      }
-      #menu #mgrid .mprice-box {
-        padding: 10px 12px;
-        margin: auto 0 12px 0;
-        gap: 6px;
-      }
-      #menu #mgrid .price-row {
-        font-size: 0.92rem;
-      }
-      #menu #mgrid .mwrap .btn-red {
-        padding: 10px 18px !important;
-        font-size: 0.92rem !important;
-        width: auto;
-      }
-      #menu #mgrid .expand-hint {
-        font-size: 0.78rem;
-      }
-      #menu #mgrid .mwrap .mfoot {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-      }
+      #category .catimg { width: 82px !important; height: 82px !important; }
+      #menu #mgrid .mwrap .mimg { height: 215px !important; min-height: 215px !important; max-height: 215px !important; }
+      #menu #mgrid .mwrap .mbody { padding: 20px !important; }
+      #menu #mgrid .mwrap .mcat { font-size: 0.8rem !important; }
+      #menu #mgrid .mwrap .mtit { font-size: 1.3rem !important; margin-bottom: 6px !important; }
+      #menu #mgrid .mwrap .mdesc { display: block !important; font-size: 0.92rem; line-height: 1.4; margin-bottom: 10px; }
+      #menu #mgrid .mprice-box { padding: 10px 12px; margin: auto 0 12px 0; gap: 6px; }
+      #menu #mgrid .price-row { font-size: 0.92rem; }
+      #menu #mgrid .mwrap .btn-red { padding: 10px 18px !important; font-size: 0.92rem !important; width: auto; }
+      #menu #mgrid .expand-hint { font-size: 0.78rem; }
+      #menu #mgrid .mwrap .mfoot { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; }
     }
 
- /* ==========================================
-   MODAL AMPLIADO (LIGHTBOX) - LA MARCE
-========================================== */
-.card-lightbox {
-  position: fixed !important;
-  top: 0 !important;
-  left: 0 !important;
-  width: 100vw !important;
-  height: 100dvh !important;
-  z-index: 99999 !important;
-  display: none;
-  align-items: center !important;
-  justify-content: center !important;
-  padding: 16px !important;
-  background: rgba(15, 12, 11, 0.86) !important;
-  overflow: hidden !important;
-  box-sizing: border-box !important;
+    /* Alias para transferir + animación */
+    .alias-banner {
+      background: linear-gradient(135deg, #fff8ea 0%, #fff0d6 100%);
+      border: 1.5px dashed #8b1e1a;
+      border-radius: 14px;
+      padding: 14px 18px;
+      max-width: 600px;
+      margin: 0 auto 24px auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 6px 18px rgba(139, 30, 26, 0.08);
+    }
+    .alias-label { display: block; font-size: 0.78rem; color: #5c4944; font-weight: 500; }
+    .alias-text { font-size: 1.05rem; font-weight: 700; color: #8b1e1a; }
+    .btn-copy-alias {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #8b1e1a; color: #fff; border: none; border-radius: 999px;
+      padding: 8px 16px; font-size: 0.85rem; font-weight: 600; cursor: pointer;
+      transition: transform 0.2s ease, background 0.25s ease;
+    }
+    .btn-copy-alias:hover { background: #6b1411; transform: translateY(-2px); }
+    .btn-copy-mini {
+      background: #faf6ee; color: #8b1e1a; border: 1px dashed rgba(139, 30, 26, 0.4);
+      border-radius: 8px; padding: 5px 9px; font-size: 0.74rem; font-weight: 600;
+      cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+      gap: 4px; width: 100%;
+    }
+    .btn-copy-alias.copied, .btn-copy-mini.copied {
+      background: #1f6f43 !important; color: #fff !important; border-color: #1f6f43 !important;
+      animation: aliasPop 0.4s ease;
+    }
+    @keyframes aliasPop {
+      0% { transform: scale(1); }
+      40% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+    .alias-toast {
+      position: fixed; bottom: 24px; left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #1f6f43; color: #fff; padding: 10px 22px; border-radius: 999px;
+      font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; gap: 8px;
+      opacity: 0; pointer-events: none; z-index: 1000000;
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+    }
+    .alias-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* Carrusel Nosotros con Zoom (seguro con .astack / .amain) */
+#about .astack {
+  position: relative;
+  overflow: visible;
 }
 
-.card-lightbox.is-open {
-  display: flex !important;
+#about .amain {
+  position: relative;
+  width: 100%;
+  height: 290px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #171717;
 }
 
-.card-lightbox-dialog {
-  position: relative !important;
-  display: flex !important;
-  flex-direction: column !important;
+@media (min-width: 768px) {
+  #about .amain {
+    height: 380px;
+  }
+}
+
+#about .about-swiper,
+#about .about-swiper .swiper-wrapper,
+#about .about-swiper .swiper-slide {
   width: 100% !important;
-  max-width: 520px !important;
-  max-height: calc(100dvh - 32px) !important;
-  margin: 0 !important;
-  background: #fffdf9 !important;
-  border-radius: 18px !important;
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45) !important;
-  overflow: hidden !important;
-  box-sizing: border-box !important;
+  height: 100% !important;
 }
 
-.card-lightbox-close {
-  position: absolute !important;
-  top: 10px !important;
-  right: 10px !important;
-  z-index: 10 !important;
-  width: 36px !important;
-  height: 36px !important;
-  border-radius: 50% !important;
-  border: 2px solid #fff !important;
-  background: #8b1e1a !important;
-  color: #fff !important;
-  font-size: 1rem !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  cursor: pointer !important;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3) !important;
+#about .about-swiper .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: scale(1);
+  transition: transform 4.5s ease-out;
 }
 
-.card-lightbox-img {
-  display: block !important;
-  width: 100% !important;
-  height: 220px !important;
-  flex-shrink: 0 !important;
-  object-fit: cover !important;
-  object-position: center !important;
+#about .about-swiper .swiper-slide-active img {
+  transform: scale(1.08);
 }
 
-.card-lightbox-body {
-  flex: 1 1 auto !important;
-  min-height: 0 !important;
-  width: 100% !important;
-  padding: 16px 18px 18px !important;
-  overflow-y: auto !important;
-  overflow-x: hidden !important;
-  box-sizing: border-box !important;
+#about .about-swiper .swiper-button-next,
+#about .about-swiper .swiper-button-prev {
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  background: rgba(139, 30, 26, 0.85);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
 }
 
-.card-lightbox-body .mtit {
-  font-size: 1.4rem !important;
-  line-height: 1.25 !important;
-  margin-bottom: 8px !important;
-  color: #3b231e !important;
+#about .about-swiper .swiper-button-next::after,
+#about .about-swiper .swiper-button-prev::after {
+  font-size: 0.95rem;
+  font-weight: 700;
 }
 
-.card-lightbox-body .mdesc {
-  display: block !important;
-  font-size: 0.92rem !important;
-  line-height: 1.5 !important;
-  margin-bottom: 12px !important;
-  color: #666 !important;
-}
+ 
 
-.card-lightbox-body .mprice-box {
-  display: flex !important;
-  flex-direction: column !important;
-  gap: 6px !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  margin: 10px 0 12px !important;
-  padding: 10px 12px !important;
-  background: #faf6ee !important;
-  border-radius: 10px !important;
-  border: 1px dashed rgba(139, 30, 26, 0.25) !important;
-  box-sizing: border-box !important;
-}
+    /* Modal ampliado tarjeta menú */
+    .card-lightbox {
+      position: fixed !important; top: 0 !important; left: 0 !important;
+      width: 100vw !important; height: 100dvh !important; z-index: 99999 !important;
+      display: none; align-items: center !important; justify-content: center !important;
+      padding: 16px !important; background: rgba(15, 12, 11, 0.86) !important;
+    }
+    .card-lightbox.is-open { display: flex !important; }
+    .card-lightbox-dialog {
+      position: relative !important; display: flex !important; flex-direction: column !important;
+      width: 100% !important; max-width: 520px !important; max-height: calc(100dvh - 32px) !important;
+      background: #fffdf9 !important; border-radius: 18px !important; overflow: hidden !important;
+    }
+    .card-lightbox-close {
+      position: absolute !important; top: 10px !important; right: 10px !important; z-index: 10 !important;
+      width: 36px !important; height: 36px !important; border-radius: 50% !important;
+      border: 2px solid #fff !important; background: #8b1e1a !important; color: #fff !important;
+      display: flex !important; align-items: center !important; justify-content: center !important; cursor: pointer !important;
+    }
+    .card-lightbox-img { width: 100% !important; height: 220px !important; object-fit: cover !important; }
+    .card-lightbox-body { padding: 16px 18px 18px !important; overflow-y: auto !important; }
 
-.card-lightbox-body .price-row {
-  display: flex !important;
-  justify-content: space-between !important;
-  align-items: center !important;
-  gap: 8px !important;
-  width: 100% !important;
-  min-width: 0 !important;
-}
-
-.card-lightbox-body .price-size {
-  font-size: 0.88rem !important;
-  min-width: 0 !important;
-}
-
-.card-lightbox-body .price-val {
-  font-size: 0.88rem !important;
-  white-space: nowrap !important;
-}
-
-@media (max-width: 575.98px) {
-  .card-lightbox {
-    padding: 14px 18px !important;
-  }
-
-  .card-lightbox-dialog {
-    width: calc(100vw - 36px) !important;
-    max-width: 324px !important;
-    max-height: calc(100dvh - 28px) !important;
-    border-radius: 16px !important;
-  }
-
-  .card-lightbox-img {
-    height: 170px !important;
-  }
-
-  .card-lightbox-body {
-    padding: 14px 15px 16px !important;
-  }
-
-  .card-lightbox-body .mtit {
-    font-size: 1.2rem !important;
-  }
-
-  .card-lightbox-body .mdesc {
-    font-size: 0.85rem !important;
-  }
-
-  .card-lightbox-body .price-size,
-  .card-lightbox-body .price-val {
-    font-size: 0.84rem !important;
-  }
-}
-
-
+    /* Preloader */
+    #marce-preloader {
+      position: fixed; inset: 0; z-index: 999999; background: #fff8f0;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+    #marce-preloader.ocultar { opacity: 0; visibility: hidden; pointer-events: none; }
+    .mp-caja {
+      position: relative; width: 210px; height: 210px; display: grid;
+      grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 8px;
+      border-radius: 16px; background: #ff6b00;
+    }
+    .mp-pieza {
+      background: rgba(255, 255, 255, 0.08); border-radius: 10px;
+      display: flex; align-items: center; justify-content: center; font-size: 1.7rem; opacity: 0;
+      transition: transform 0.65s ease, opacity 0.45s ease;
+    }
+    .mp-pieza.lista { opacity: 1; transform: translate(0, 0) scale(1) !important; }
+    .mp-logo-circulo {
+      position: absolute; inset: 22px; border-radius: 50%; overflow: hidden;
+      background: #111625; border: 2px solid #2c1703; opacity: 0; transform: scale(0.7);
+      transition: opacity 0.9s ease, transform 0.9s ease; z-index: 5;
+    }
+    .mp-logo-circulo.ver { opacity: 1; transform: scale(1); }
+    .mp-logo-circulo img { width: 100%; height: 100%; object-fit: cover; }
+    .mp-barra-wrap { width: 210px; }
+    .mp-texto { display: flex; justify-content: space-between; font-size: 0.75rem; color: #75320b; margin-bottom: 6px; font-weight: 700; }
+    .mp-barra-fondo { width: 100%; height: 6px; background: rgba(0, 0, 0, 0.12); border-radius: 99px; overflow: hidden; }
+    .mp-barra-relleno { width: 0%; height: 100%; background: linear-gradient(90deg, #31250a, #ff6b00); }
   </style>
 
-  
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "name": "La Marce",
-  "url": "https://danielvidela.github.io/la-marce/",
-  "logo": "https://danielvidela.github.io/la-marce/img/logo_la_marce.png",
-  "image": "https://danielvidela.github.io/la-marce/img/logo_la_marce.png",
-  "description": "La Marce ofrece comidas rápidas, pizzas, lomos, hamburguesas, sándwiches, viandas y otras opciones en Km 8, Mendoza.",
-  "telephone": "+5492612048696",
-  "servesCuisine": [
-    "Comida rápida",
-    "Pizzas",
-    "Sándwiches",
-    "Hamburguesas",
-    "Lomos",
-    "Viandas"
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Km 8",
-    "addressRegion": "Mendoza",
-    "addressCountry": "AR"
-  },
-  "hasMap": "https://maps.app.goo.gl/DSPRJwHMqoGun8y99"
-}
-</script>
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "La Marce",
+    "url": "https://danielvidela.github.io/la-marce/",
+    "logo": "https://danielvidela.github.io/la-marce/img/logo_la_marce.png",
+    "image": "https://danielvidela.github.io/la-marce/img/logo_la_marce.png",
+    "description": "La Marce ofrece comidas rápidas, pizzas, lomos, hamburguesas, sándwiches, viandas y otras opciones en Km 8, Mendoza.",
+    "telephone": "+5492612720102",
+    "servesCuisine": ["Comida rápida", "Pizzas", "Sándwiches", "Hamburguesas", "Lomos", "Viandas"],
+    "address": { "@type": "PostalAddress", "addressLocality": "Km 8", "addressRegion": "Mendoza", "addressCountry": "AR" },
+    "hasMap": "https://maps.app.goo.gl/DSPRJwHMqoGun8y99"
+  }
+  </script>
 </head>
-
 <body>
 
- <!-- PRELOADER LA MARCE -->
-<style>
-  #marce-preloader {
-    position: fixed;
-    inset: 0;
-    z-index: 999999;
-    background: #fff8f0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    font-family: system-ui, sans-serif;
-    transition: opacity 0.6s ease, visibility 0.6s ease;
-  }
-  #marce-preloader.ocultar {
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-  }
-  .mp-caja {
-    position: relative;
-    width: 210px;
-    height: 210px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 6px;
-    padding: 8px;
-    border-radius: 16px;
-    background: #ff6b00;
-    border: 1px solid rgba(255, 107, 0, 0.45);
-  }
-  .mp-pieza {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 107, 0, 0.45);
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.7rem;
-    opacity: 0;
-    transition: transform 0.65s ease, opacity 0.45s ease;
-  }
-  .mp-pieza.lista {
-    opacity: 1;
-    transform: translate(0, 0) scale(1) !important;
-  }
-  .mp-logo-circulo {
-    position: absolute;
-    inset: 22px;
-    border-radius: 50%;
-    overflow: hidden;
-    background: #111625;
-    border: 2px solid #2c1703;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-    transform: scale(0.7);
-    transition: opacity 0.9s ease, transform 0.9s ease;
-    z-index: 5;
-  }
-  .mp-logo-circulo.ver {
-    opacity: 1;
-    transform: scale(1);
-  }
-  .mp-logo-circulo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 50%;
-  }
-  .mp-barra-wrap {
-    width: 210px;
-  }
-  .mp-texto {
-    display: flex;
-    justify-content: space-between;
-    font-size: 0.75rem;
-    color: #75320b;
-    margin-bottom: 6px;
-    font-weight: 700;
-  }
-  .mp-barra-fondo {
-    width: 100%;
-    height: 6px;
-    background: rgba(255, 255, 255, 0.12);
-    border-radius: 99px;
-    overflow: hidden;
-  }
-  .mp-barra-relleno {
-    width: 0%;
-    height: 100%;
-    background: linear-gradient(90deg, #31250a, #ff6b00);
-  }
-</style>
-
-<div id="marce-preloader">
-  <div class="mp-caja">
-    <div class="mp-pieza" data-x="-60" data-y="-60">🍔</div>
-    <div class="mp-pieza" data-x="0" data-y="-70">🍕</div>
-    <div class="mp-pieza" data-x="60" data-y="-60">🌮</div>
-    <div class="mp-pieza" data-x="-70" data-y="0">🍟</div>
-    <div class="mp-pieza" data-x="0" data-y="0">🔥</div>
-    <div class="mp-pieza" data-x="70" data-y="0">🥪</div>
-    <div class="mp-pieza" data-x="-60" data-y="60">🥟</div>
-    <div class="mp-pieza" data-x="0" data-y="70">🥗</div>
-    <div class="mp-pieza" data-x="60" data-y="60">🍰</div>
-
-    <div class="mp-logo-circulo" id="mpLogoCirculo">
-      <img src="img/logo_la_marce.png" alt="Logo La Marce">
+  <!-- PRELOADER -->
+  <div id="marce-preloader">
+    <div class="mp-caja">
+      <div class="mp-pieza" data-x="-60" data-y="-60">🍔</div>
+      <div class="mp-pieza" data-x="0" data-y="-70">🍕</div>
+      <div class="mp-pieza" data-x="60" data-y="-60">🌮</div>
+      <div class="mp-pieza" data-x="-70" data-y="0">🍟</div>
+      <div class="mp-pieza" data-x="0" data-y="0">🔥</div>
+      <div class="mp-pieza" data-x="70" data-y="0">🥪</div>
+      <div class="mp-pieza" data-x="-60" data-y="60">🥟</div>
+      <div class="mp-pieza" data-x="0" data-y="70">🥗</div>
+      <div class="mp-pieza" data-x="60" data-y="60">🍰</div>
+      <div class="mp-logo-circulo" id="mpLogoCirculo"><img src="img/logo_la_marce.png" alt="Logo La Marce"></div>
+    </div>
+    <div class="mp-barra-wrap">
+      <div class="mp-texto"><span id="mpEstado">CARGANDO...</span><span id="mpPorcentaje">0%</span></div>
+      <div class="mp-barra-fondo"><div class="mp-barra-relleno" id="mpBarra"></div></div>
     </div>
   </div>
-
-  <div class="mp-barra-wrap">
-    <div class="mp-texto">
-      <span id="mpEstado">CARGANDO...</span>
-      <span id="mpPorcentaje">0%</span>
-    </div>
-    <div class="mp-barra-fondo">
-      <div class="mp-barra-relleno" id="mpBarra"></div>
-    </div>
-  </div>
-</div>
-
-<script>
-(function () {
-  var preloader = document.getElementById("marce-preloader");
-  if (!preloader) return;
-
-  var piezas = preloader.querySelectorAll(".mp-pieza");
-  var logo = document.getElementById("mpLogoCirculo");
-  var barra = document.getElementById("mpBarra");
-  var porcentaje = document.getElementById("mpPorcentaje");
-  var estado = document.getElementById("mpEstado");
-
-  for (var i = 0; i < piezas.length; i++) {
-    var x = piezas[i].getAttribute("data-x") || 0;
-    var y = piezas[i].getAttribute("data-y") || 0;
-    piezas[i].style.transform = "translate(" + x + "px, " + y + "px) scale(0.5)";
-  }
-
-  for (var j = 0; j < piezas.length; j++) {
-    (function (idx, espera) {
-      setTimeout(function () {
-        piezas[idx].classList.add("lista");
-      }, espera);
-    })(j, 180 + j * 180);
-  }
-
-  setTimeout(function () {
-    if (logo) logo.classList.add("ver");
-    if (estado) estado.textContent = "LA MARCE";
-  }, 3000);
-
-  var inicio = Date.now();
-  var duracion = 6000;
-
-  var intervalo = setInterval(function () {
-    var transcurrido = Date.now() - inicio;
-    var avance = Math.min(transcurrido / duracion, 1);
-    var num = Math.round(avance * 100);
-
-    if (barra) barra.style.width = num + "%";
-    if (porcentaje) porcentaje.textContent = num + "%";
-
-    if (avance >= 1) {
-      clearInterval(intervalo);
-      preloader.classList.add("ocultar");
-      setTimeout(function () {
-        if (preloader.parentNode) preloader.parentNode.removeChild(preloader);
-      }, 650);
-    }
-  }, 50);
-})();
-</script>
 
   <!-- TOP BAR -->
   <div id="topbar">
     <div class="container">
       <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
         <div class="top-contact d-flex flex-wrap">
-          <span><i class="fas fa-phone-alt"></i> <a href="https://wa.me/5492612048696" target="_blank" rel="noopener">+54 9 261 204-8696</a></span>
+          <span><i class="fas fa-phone-alt"></i> <a href="https://wa.me/5492612720102" target="_blank" rel="noopener">+54 9 2612 72-0102</a></span>
           <span><i class="fas fa-map-marker-alt"></i> Km 8 · Guaymallén / Maipú</span>
         </div>
         <div class="d-flex align-items-center gap-3">
@@ -688,7 +442,7 @@
           </div>
         </div>
       </a>
-      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="Abrir menú">
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-label="Abrir menú">
         <i class="fas fa-bars" style="color:var(--primary);font-size:1.35rem;"></i>
       </button>
       <div class="collapse navbar-collapse" id="navmenu">
@@ -699,7 +453,7 @@
           <li class="nav-item"><a class="nav-link" href="#menu">Menú</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact-section">Ubicación</a></li>
         </ul>
-        <a href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20hacer%20un%20pedido%20o%20consulta." class="nav-link nav-cta" target="_blank" rel="noopener">
+        <a href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20hacer%20un%20pedido%20o%20consulta." class="nav-link nav-cta" target="_blank" rel="noopener">
           <i class="fab fa-whatsapp me-1"></i> Consultar
         </a>
       </div>
@@ -708,9 +462,6 @@
 
   <!-- HERO -->
   <section id="hero">
-    <div class="hs hs1"></div>
-    <div class="hs hs2"></div>
-    <div class="hbgtxt"></div>
     <div class="container">
       <div class="row align-items-center g-5" style="min-height:88vh;">
         <div class="col-lg-6">
@@ -721,107 +472,96 @@
               <small style="color:#5c4944;font-size:0.78rem;">Hecho con amor · Sabor que enamora</small>
             </div>
           </div>
-          <a href="#contact-section"><div class="hbadge">
-            <div class="hbi"><i class="fas fa-map-marker-alt"></i></div>
-            <span>Estamos en Km 8 · Guaymallén y Maipú</span>
-          </div></a>
           <h1 class="htitle">La Marce: <span class="hl">comidas rápidas</span><br>y viandas en Km 8</h1>
           <p class="hdesc">Pizzas, sándwiches, viandas, papas, empanadas y pasteles fritos. Las opciones más chicas tienen precios más económicos.</p>
           <div class="d-flex flex-wrap gap-3 mb-2">
             <a href="#menu" class="btn-red"><i class="fas fa-utensils"></i> Ver menú y precios</a>
-            <a href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20hacer%20un%20pedido." class="magnific_popup btn-play" target="_blank" rel="noopener">
+            <a href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20hacer%20un%20pedido." class="btn-play" target="_blank" rel="noopener">
               <div class="pico"><i class="fab fa-whatsapp"></i></div>
               <span>Pedir por WhatsApp</span>
             </a>
           </div>
-          <div class="hstats d-flex gap-3 flex-wrap mt-4">
-            <div class="hstat"><span class="snum">Km 8</span><small>Ubicación</small></div>
-            <div class="sdiv"></div>
-            <div class="hstat"><span class="snum">6</span><small>Categorías</small></div>
-            <div class="sdiv"></div>
-            <div class="hstat"><span class="snum">WhatsApp</span><small>Consultas y pedidos</small></div>
-          </div>
         </div>
-        <div class="col-lg-6">
-          <div style="position:relative;text-align:center;">
-            <div class="hcircle">
-              <img src="img/logo_la_marce.png" alt="Logo principal de La Marce" fetchpriority="high" style="object-fit:contain;padding:18px;background:#fff9ec;">
-            </div>
-            <div class="fcard fc1">
-              <div class="fcoi r"><i class="fas fa-hamburger"></i></div>
-              <div><span class="fcnum">Comidas</span><span class="fcsm">Para disfrutar</span></div>
-            </div>
-            <div class="fcard fc2">
-              <div class="fcoi y"><i class="fas fa-map-marker-alt"></i></div>
-              <div><span class="fcnum">Km 8</span><span class="fcsm">Guaymallén / Maipú</span></div>
-            </div>
-            <div class="fcard fc3">
-              <div class="fcoi g"><i class="fab fa-whatsapp"></i></div>
-              <div><span class="fcnum">Consultanos</span><span class="fcsm">Por WhatsApp</span></div>
-            </div>
+        <div class="col-lg-6 text-center">
+          <div class="hcircle">
+            <img src="img/logo_la_marce.png" alt="Logo principal de La Marce" style="object-fit:contain;padding:18px;background:#fff9ec;">
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- MARQUEE -->
-  <div class="mqsec">
-    <div class="mqtrack">
-      <div class="mqitem"><i class="fas fa-circle"></i>Pizzas</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Sándwiches</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Viandas</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Papas</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Empanadas y Pasteles fritos</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Bebidas y Helados</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Pizzas</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Sándwiches</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Viandas</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Papas</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Empanadas y Pasteles fritos</div>
-      <div class="mqitem"><i class="fas fa-circle"></i>Bebidas y Helados</div>
-    </div>
-  </div>
-
-  <!-- CATEGORÍAS GENERALES -->
+  <!-- CATEGORÍAS -->
   <section id="category">
     <div class="container">
       <div class="text-center mb-4">
         <span class="slbl">¿Qué te gustaría comer?</span>
         <h2 class="stitle">Nuestras <span>categorías</span></h2>
         <div class="sline"></div>
-        <p class="sdesc mx-auto" style="max-width:540px;">Elegí una categoría general para filtrar el menú de La Marce en Km 8.</p>
       </div>
       <div class="row g-3 justify-content-center">
-        <div class="col-6 col-md-4 col-lg-2">
-          <a class="catcard" href="#menu" data-filter="pizzas"><img class="catimg" src="img/menu/piza_especial.png" alt="Pizzas"><div class="catnm">Pizzas</div><div class="catct">Ver productos</div></a>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2">
-          <a class="catcard" href="#menu" data-filter="sandwiches"><img class="catimg" src="img/menu/lomo_completo.png" alt="Sándwiches"><div class="catnm">Sándwiches</div><div class="catct">Ver productos</div></a>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2">
-          <a class="catcard" href="#menu" data-filter="viandas"><img class="catimg" src="img/menu/viandas.png" alt="Viandas"><div class="catnm">Viandas</div><div class="catct">Ver productos</div></a>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2">
-          <a class="catcard" href="#menu" data-filter="papas"><img class="catimg" src="img/menu/papas.png" alt="Papas"><div class="catnm">Papas</div><div class="catct">Ver productos</div></a>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2">
-          <a class="catcard" href="#menu" data-filter="empanadas"><img class="catimg" src="img/menu/empanadas.png" alt="Empanadas y pasteles fritos"><div class="catnm">Empanadas</div><div class="catct">Ver productos</div></a>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2">
-          <a class="catcard" href="#menu" data-filter="bebidas"><img class="catimg" src="img/menu/cerveza.png" alt="Bebidas y helados"><div class="catnm">Bebidas y postres</div><div class="catct">Ver productos</div></a>
-        </div>
+        <div class="col-6 col-md-4 col-lg-2"><a class="catcard" href="#menu" data-filter="pizzas"><img class="catimg" src="img/menu/piza_especial.png" alt="Pizzas"><div class="catnm">Pizzas</div><div class="catct">Ver productos</div></a></div>
+        <div class="col-6 col-md-4 col-lg-2"><a class="catcard" href="#menu" data-filter="sandwiches"><img class="catimg" src="img/menu/lomo_completo.png" alt="Sándwiches"><div class="catnm">Sándwiches</div><div class="catct">Ver productos</div></a></div>
+        <div class="col-6 col-md-4 col-lg-2"><a class="catcard" href="#menu" data-filter="viandas"><img class="catimg" src="img/menu/viandas.png" alt="Viandas"><div class="catnm">Viandas</div><div class="catct">Ver productos</div></a></div>
+        <div class="col-6 col-md-4 col-lg-2"><a class="catcard" href="#menu" data-filter="papas"><img class="catimg" src="img/menu/papas.png" alt="Papas"><div class="catnm">Papas</div><div class="catct">Ver productos</div></a></div>
+        <div class="col-6 col-md-4 col-lg-2"><a class="catcard" href="#menu" data-filter="empanadas"><img class="catimg" src="img/menu/empanadas.png" alt="Empanadas"><div class="catnm">Empanadas</div><div class="catct">Ver productos</div></a></div>
+        <div class="col-6 col-md-4 col-lg-2"><a class="catcard" href="#menu" data-filter="bebidas"><img class="catimg" src="img/menu/cerveza.png" alt="Bebidas y postres"><div class="catnm">Bebidas y postres</div><div class="catct">Ver productos</div></a></div>
       </div>
     </div>
   </section>
 
-  <!-- NOSOTROS -->
+  <!-- NOSOTROS (CARRUSEL CON ZOOM + CLICK PANTALLA COMPLETA) -->
   <section id="about">
     <div class="container">
       <div class="row align-items-center g-5">
         <div class="col-lg-5" data-aos="fade-right">
           <div class="astack">
-            <div class="amain"><img src="img/about1.jpg" alt="Comidas de La Marce en Km 8"></div>
+            <div class="amain">
+              <div class="swiper about-swiper" id="aboutSwiper">
+                               <div class="swiper-wrapper">
+                  <div class="swiper-slide"><img src="img/about1.jpg" alt="Comidas de La Marce en Km 8"></div>
+                 <div class="swiper-slide"><img src="img/testimonial/marce928.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce929.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce930.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce931.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce933.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce934.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce935.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce940.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce942.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce943.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce944.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce945.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce946.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce947.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce948.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce949.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce950.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce951.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce952.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce955.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce957.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce959.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce971.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce975.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce976.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce977.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce983.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce984.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce985.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce986.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce987.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce988.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce989.jpg" alt="La Marce" loading="lazy"></div>
+<div class="swiper-slide"><img src="img/testimonial/marce990.jpg" alt="La Marce" loading="lazy"></div>
+
+                </div>
+
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+              
+              </div>
+            </div>
             <div class="asm"><img src="img/logo_la_marce.png" alt="Logo La Marce" style="object-fit:contain;background:#fff9ec;padding:6px;"></div>
           </div>
         </div>
@@ -829,40 +569,32 @@
           <span class="slbl">La Marce</span>
           <h2 class="stitle text-start">Un lugar para disfrutar de <span>algo rico</span></h2>
           <div class="sline lft"></div>
-          <p class="sdesc mb-4">Estamos en Km 8, en el límite entre Guaymallén y Maipú, frente a la Escuela Teniente General Aguirre. Tenemos pizzas, sándwiches, viandas, papas, empanadas, pasteles fritos y mucho más para disfrutar en el local o retirar tu pedido.</p>
-          <div class="mb-4">
-            <div class="fti">
-              <div class="ftico r"><i class="fas fa-utensils"></i></div>
-              <div><h6>Tamaños para todos los gustos</h6><p>Las opciones más chicas tienen precios más económicos para que elijas según tu hambre o presupuesto.</p></div>
-            </div>
-            <div class="fti">
-              <div class="ftico y"><i class="fas fa-store"></i></div>
-              <div><h6>Te esperamos en el local</h6><p>Podés venir a compartir tu comida en nuestras mesas o pasar a retirar tu pedido.</p></div>
-            </div>
-            <div class="fti">
-              <div class="ftico g"><i class="fab fa-whatsapp"></i></div>
-              <div><h6>Consultas y pedidos por WhatsApp</h6><p>Escribinos para consultar disponibilidad del día o hacer tu encargo.</p></div>
-            </div>
-          </div>
+          <p class="sdesc mb-4">Estamos en Km 8, en el límite entre Guaymallén y Maipú, frente a la Escuela Teniente General Aguirre. Tocá las fotos para verlas en pantalla completa.</p>
           <a href="#menu" class="btn-red"><i class="fas fa-book-open"></i>Ver menú y precios</a>
         </div>
       </div>
     </div>
   </section>
-   <!-- MENÚ (1 TARJETA POR PRODUCTO · 2 POR FILA EN CELULAR Y PC · AMPLIABLE AL CLIC) -->
+
+  <!-- MENÚ -->
   <section id="menu">
     <div class="container">
       <div class="text-center mb-4">
         <span class="slbl">Elegí tu próxima comida</span>
         <h2 class="stitle">Menú de <span>La Marce</span></h2>
         <div class="sline"></div>
-        <!-- <p class="sdesc mx-auto" style="max-width:580px;">Hacé clic en cualquier tarjeta para verla en tamaño completo. Cuando hay distintos tamaños o precios, las opciones más económicas corresponden a porciones más chicas.</p> -->
       </div>
 
-      <!-- <div class="price-note-banner text-center">
-        <i class="fas fa-info-circle me-1" style="color:#8b1e1a;"></i>
-        <strong>Nota de precios:</strong> cuando un producto tiene opciones más baratas, es porque corresponden a <strong>tamaños o porciones más chicas</strong>. Tocá una tarjeta para ampliarla.
-      </div> -->
+      <!-- ALIAS ARRIBA DEL MENÚ (✏️ reemplazá TU.ALIAS.AQUI cuando lo tengas) -->
+      <div class="alias-banner">
+        <div class="alias-info">
+          <span class="alias-label"><i class="fas fa-university me-1"></i> Alias para transferir y pagar:</span>
+          <span class="alias-text" id="aliasDisplay">acebo17.mp</span>
+        </div>
+        <button type="button" class="btn-copy-alias" onclick="copiarAlias(this)">
+          <i class="far fa-copy"></i> <span>Copiar alias</span>
+        </button>
+      </div>
 
       <div class="text-center mb-4">
         <button class="filtbtn active" data-f="all">Todo</button>
@@ -874,21 +606,17 @@
         <button class="filtbtn" data-f="bebidas">Bebidas / Helados</button>
       </div>
 
-      <!-- 2 TARJETAS POR FILA EN CELULAR Y ESCRITORIO (col-6) -->
       <div class="row g-3 g-md-4" id="mgrid">
-        <!-- PIZZAS -->
         <div class="col-6 mwrap" data-c="pizzas">
           <div class="mcard">
             <div class="mimg"><img src="img/menu/piza_musa.png" alt="Pizza Muzzarella caserita" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Pizzas</div>
-              <div class="mtit">Pizza Muzzarella</div>
+              <div class="mcat">Pizzas</div><div class="mtit">Pizza Muzzarella</div>
               <div class="mdesc">Pizza caserita con abundante muzzarella gratinada, ideal para compartir.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Caserita</span><span class="price-val chico">$10.000</span></div>
-              </div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Caserita</span><span class="price-val chico">$10.000</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20una%20Pizza%20Muzzarella%20caserita%20(%2410.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20una%20Pizza%20Muzzarella%20caserita%20(%2410.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -899,33 +627,28 @@
           <div class="mcard">
             <div class="mimg"><img src="img/menu/piza_especial.png" alt="Pizza Especial jamón y morrón" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Pizzas</div>
-              <div class="mtit">Pizza Especial</div>
+              <div class="mcat">Pizzas</div><div class="mtit">Pizza Especial</div>
               <div class="mdesc">Pizza caserita de jamón y morrón, bien cargada y sabrosa.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Jamón y morrón</span><span class="price-val">$15.000</span></div>
-              </div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Jamón y morrón</span><span class="price-val">$15.000</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20una%20Pizza%20Especial%20de%20jam%C3%B3n%20y%20morr%C3%B3n%20(%2415.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20una%20Pizza%20Especial%20de%20jam%C3%B3n%20y%20morr%C3%B3n%20(%2415.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- SÁNDWICHES -->
         <div class="col-6 mwrap" data-c="sandwiches">
           <div class="mcard">
             <div class="mimg"><img src="img/menu/lomo_grandecito.png" alt="Lomo común con dos huevos" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Sándwiches</div>
-              <div class="mtit">Lomo común</div>
+              <div class="mcat">Sándwiches</div><div class="mtit">Lomo común</div>
               <div class="mdesc">Tierno bife de carne veteada de primera calidad en pan árabe, acompañado con dos huevos.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">2 huevos · Pan árabe</span><span class="price-val chico">$16.000</span></div>
-              </div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">2 huevos · Pan árabe</span><span class="price-val chico">$16.000</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20Lomo%20com%C3%BAn%20(%2416.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20Lomo%20com%C3%BAn%20(%2416.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -936,14 +659,12 @@
           <div class="mcard">
             <div class="mimg"><img src="img/menu/lomo_completo.png" alt="Lomo Especial completo" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Sándwiches</div>
-              <div class="mtit">Lomo Especial</div>
-              <div class="mdesc">Tierno bife de carne veteada de primera calidad en pan árabe, con dos huevos, queso mantecoso derretido, paleta, lechuga fresca, tomate y aderezos.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Completo · Pan árabe</span><span class="price-val">$19.000</span></div>
-              </div>
+              <div class="mcat">Sándwiches</div><div class="mtit">Lomo Especial</div>
+              <div class="mdesc">Tierno bife de carne veteada en pan árabe, con dos huevos, queso mantecoso, paleta, lechuga, tomate y aderezos.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Completo · Pan árabe</span><span class="price-val">$19.000</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20Lomo%20Especial%20(%2419.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20Lomo%20Especial%20(%2419.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -954,14 +675,12 @@
           <div class="mcard">
             <div class="mimg"><img src="img/menu/hamburgueza.png" alt="Hamburguesa XL" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Sándwiches</div>
-              <div class="mtit">Hamburguesa XL</div>
+              <div class="mcat">Sándwiches</div><div class="mtit">Hamburguesa XL</div>
               <div class="mdesc">Con lechuga, tomate, dos huevos, queso mantecoso y paleta.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">XL</span><span class="price-val">$13.000</span></div>
-              </div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">XL</span><span class="price-val">$13.000</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20una%20Hamburguesa%20XL%20(%2413.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20una%20Hamburguesa%20XL%20(%2413.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -970,16 +689,14 @@
 
         <div class="col-6 mwrap" data-c="sandwiches">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/haburgeza_comun.png" alt="Combo Hamburguesa individual con papas fritas" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/haburgeza_comun.png" alt="Combo Hamburguesa + Papas" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Sándwiches</div>
-              <div class="mtit">Combo Hamburguesa + Papas</div>
+              <div class="mcat">Sándwiches</div><div class="mtit">Combo Hamburguesa + Papas</div>
               <div class="mdesc">Hamburguesa individual acompañada de una porción de papas fritas.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Individual + papas</span><span class="price-val chico">$9.000</span></div>
-              </div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Individual + papas</span><span class="price-val chico">$9.000</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20el%20Combo%20Hamburguesa%20individual%20con%20papas%20fritas%20(%249.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20el%20Combo%20Hamburguesa%20individual%20con%20papas%20fritas%20(%249.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -988,35 +705,14 @@
 
         <div class="col-6 mwrap" data-c="sandwiches">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/sanguche_milaneza.png" alt="Sánguche de milanesa de carne en pan francés" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/sanguche_milaneza.png" alt="Sánguche de milanesa de carne" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Sándwiches</div>
-              <div class="mtit">Sánguche de milanesa de carne</div>
+              <div class="mcat">Sándwiches</div><div class="mtit">Sánguche de milanesa de carne</div>
               <div class="mdesc">Milanesa de carne casera en pan francés con lechuga, tomate y aderezos.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">De carne · Pan francés</span><span class="price-val">$11.000</span></div>
-              </div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">De carne · Pan francés</span><span class="price-val">$11.000</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20S%C3%A1nguche%20de%20milanesa%20de%20carne%20(%2411.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
-                <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
-              </div>
-            </div>
-          </div>
-        </div>
-         <div class="col-6 mwrap" data-c="sandwiches">
-          <div class="mcard">
-            <div class="mimg"><img src="img/menu/miga.jpg" alt="Sánguche de milanesa de carne en pan francés" loading="lazy"></div>
-            <div class="mbody">
-              <div class="mcat">Sándwiches</div>
-              <div class="mtit">SANDWICHES DE MIGA </div>
-              <div class="mdesc">Los clasicos sanguchitos de miga  .</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Chico </span><span class="price-val">$2.500</span></div>
-                <div class="price-row"><span class="price-size">Grande  </span><span class="price-val">$4.000</span></div>
-
-              </div>
-              <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20S%C3%A1nguche%20de%20milanesa%20de%20carne%20(%2411.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20S%C3%A1nguche%20de%20milanesa%20de%20carne%20(%2411.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1025,16 +721,33 @@
 
         <div class="col-6 mwrap" data-c="sandwiches">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/chori.png" alt="Choripán en pan francés" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/miga.jpg" alt="Sándwiches de miga" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Sándwiches</div>
-              <div class="mtit">Choripán</div>
-              <div class="mdesc">En pan francés con lechuga, tomate y aderezos.</div>
+              <div class="mcat">Sándwiches</div><div class="mtit">Sándwiches de miga</div>
+              <div class="mdesc">Los clásicos sanguchitos de miga.</div>
               <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Pan francés</span><span class="price-val">$7.000</span></div>
+                <div class="price-row"><span class="price-size">Chico</span><span class="price-val">$2.500</span></div>
+                <div class="price-row"><span class="price-size">Grande</span><span class="price-val">$4.000</span></div>
               </div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20Chorip%C3%A1n%20(%247.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20s%C3%A1ndwiches%20de%20miga." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
+                <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 mwrap" data-c="sandwiches">
+          <div class="mcard">
+            <div class="mimg"><img src="img/menu/chori.png" alt="Choripán" loading="lazy"></div>
+            <div class="mbody">
+              <div class="mcat">Sándwiches</div><div class="mtit">Choripán</div>
+              <div class="mdesc">En pan francés con lechuga, tomate y aderezos.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Pan francés</span><span class="price-val">$7.000</span></div></div>
+              <div class="mfoot">
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20Chorip%C3%A1n%20(%247.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1045,14 +758,12 @@
           <div class="mcard">
             <div class="mimg"><img src="img/menu/pancho.png" alt="Pancho" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Sándwiches</div>
-              <div class="mtit">Pancho</div>
+              <div class="mcat">Sándwiches</div><div class="mtit">Pancho</div>
               <div class="mdesc">Clásico, rápido y rico para resolver al paso.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Unidad</span><span class="price-val chico">$2.500</span></div>
-              </div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Unidad</span><span class="price-val chico">$2.500</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20Pancho%20(%242.500)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20un%20Pancho%20(%242.500)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1061,48 +772,41 @@
 
         <div class="col-6 mwrap" data-c="sandwiches">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/pancho_con_gaseosa.jpeg" alt="Combo Pancho más vasito de gaseosa" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/pancho_con_gaseosa.jpeg" alt="Combo Pancho + Gaseosa" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Sándwiches</div>
-              <div class="mtit">Combo Pancho + Gaseosa</div>
+              <div class="mcat">Sándwiches</div><div class="mtit">Combo Pancho + Gaseosa</div>
               <div class="mdesc">Pancho acompañado de un vasito de gaseosa.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Pancho + vasito</span><span class="price-val chico">$3.000</span></div>
-              </div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Pancho + vasito</span><span class="price-val chico">$3.000</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20el%20Combo%20Pancho%20con%20vasito%20de%20gaseosa%20(%243.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20el%20Combo%20Pancho%20con%20vasito%20de%20gaseosa%20(%243.000)." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- VIANDAS -->
         <div class="col-6 mwrap" data-c="viandas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/viandas.png" alt="Promociones de viandas de lunes a viernes" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/viandas.png" alt="Promociones de viandas" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Viandas</div>
-              <div class="mtit">Promociones de viandas</div>
-              <div class="mdesc">De lunes a viernes, propuestas de viandas para el almuerzo del mediodía. Consultá nuestros estados para conocer los menús, promociones y opciones del día.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Lun a Vie · Mediodía</span><span class="price-val pendiente">Consultar</span></div>
-              </div>
+              <div class="mcat">Viandas</div><div class="mtit">Promociones de viandas</div>
+              <div class="mdesc">De lunes a viernes, propuestas de viandas para el almuerzo del mediodía.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Lun a Vie · Mediodía</span><span class="price-val pendiente">Consultar</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20consultar%20por%20las%20promociones%20de%20viandas%20de%20hoy." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20consultar%20por%20las%20promociones%20de%20viandas%20de%20hoy." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- PAPAS -->
         <div class="col-6 mwrap" data-c="papas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/papas_2.jpeg" alt="Bandejas de papas fritas" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/papas_2.jpeg" alt="Bandejas de papas" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Papas</div>
-              <div class="mtit">Bandejas de papas</div>
+              <div class="mcat">Papas</div><div class="mtit">Bandejas de papas</div>
               <div class="mdesc">Papas fritas crocantes con aderezos de cortesía en tres tamaños.</div>
               <div class="mprice-box">
                 <div class="price-row"><span class="price-size">Chica (+ aderezos)</span><span class="price-val chico">$4.000</span></div>
@@ -1110,7 +814,8 @@
                 <div class="price-row"><span class="price-size">Grande (+ aderezos)</span><span class="price-val">$7.000</span></div>
               </div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20una%20bandeja%20de%20papas%20con%20aderezos%20de%20cortes%C3%ADa." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20una%20bandeja%20de%20papas%20con%20aderezos%20de%20cortes%C3%ADa." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1119,30 +824,25 @@
 
         <div class="col-6 mwrap" data-c="papas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/aceitunas.jpeg" alt="Bandejas de papas fritas" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/aceitunas.jpeg" alt="Aceitunas rellenas" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Aceitunas rellenas </div>
-              <div class="mtit">Deleitate con nuestras aceitunas premium </div>
-              <div class="mdesc">Opción corta (ideal para tarjeta de menú): Deleitate con nuestras aceitunas premium, verdes y seleccionadas, rellenas de jamón y queso. Listas para picar en cualquier momento..</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">los 100 grs </span><span class="price-val chico">$2.500</span></div>
-
-              </div>
+              <div class="mcat">Aceitunas rellenas</div><div class="mtit">Aceitunas premium</div>
+              <div class="mdesc">Aceitunas verdes seleccionadas, rellenas de jamón y queso.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Los 100 grs</span><span class="price-val chico">$2.500</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20una%20bandeja%20de%20papas%20con%20aderezos%20de%20cortes%C3%ADa." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20aceitunas%20rellenas." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- EMPANADAS / PASTELITOS -->
         <div class="col-6 mwrap" data-c="empanadas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/empanadas.png" alt="Pastelitos fritos de carne con papas tipo salteñas" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/empanadas.png" alt="Pastelitos de carne y papa" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Empanadas</div>
-              <div class="mtit">Pastelitos de carne y papa</div>
+              <div class="mcat">Empanadas</div><div class="mtit">Pastelitos de carne y papa</div>
               <div class="mdesc">Tipo salteñas, bien dorados. La docena incluye ají de cortesía.</div>
               <div class="mprice-box">
                 <div class="price-row"><span class="price-size">Unidad</span><span class="price-val chico">$1.500</span></div>
@@ -1150,31 +850,28 @@
                 <div class="price-row"><span class="price-size">Docena (+ ají)</span><span class="price-val">$13.000</span></div>
               </div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20pedir%20pastelitos%20fritos%20de%20carne%20con%20papas." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20pedir%20pastelitos%20fritos%20de%20carne%20con%20papas." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- BEBIDAS / HELADOS -->
         <div class="col-6 mwrap" data-c="bebidas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/gaseosa.png" alt="Gaseosas Coca-Cola y Sprite" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/gaseosa.png" alt="Coca-Cola y Sprite" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Bebidas / Helados</div>
-              <div class="mtit">Coca-Cola y Sprite</div>
-              <div class="mdesc">Línea Coca-Cola y Sprite bien frías en distintas presentaciones para acompañar tu comida.</div>
+              <div class="mcat">Bebidas / Helados</div><div class="mtit">Coca-Cola y Sprite</div>
+              <div class="mdesc">Línea Coca-Cola y Sprite bien frías en distintas presentaciones.</div>
               <div class="mprice-box">
                 <div class="price-row"><span class="price-size">Coca-Cola 500 ml</span><span class="price-val pendiente">Consultar</span></div>
-                <div class="price-row"><span class="price-size">Coca-Cola 1,5 L desc.</span><span class="price-val pendiente">Consultar</span></div>
-                <div class="price-row"><span class="price-size">Coca-Cola 1,5 L ret. vidrio</span><span class="price-val pendiente">Consultar</span></div>
-                <div class="price-row"><span class="price-size">Coca-Cola 2,5 L desc.</span><span class="price-val pendiente">Consultar</span></div>
-                <div class="price-row"><span class="price-size">Sprite 500 ml</span><span class="price-val pendiente">Consultar</span></div>
-                <div class="price-row"><span class="price-size">Sprite 2,5 L</span><span class="price-val pendiente">Consultar</span></div>
+                <div class="price-row"><span class="price-size">Coca-Cola 1,5 L</span><span class="price-val pendiente">Consultar</span></div>
+                <div class="price-row"><span class="price-size">Sprite 500 ml / 2,5 L</span><span class="price-val pendiente">Consultar</span></div>
               </div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precios%20de%20Coca-Cola%20y%20Sprite." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precios%20de%20Coca-Cola%20y%20Sprite." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1185,15 +882,12 @@
           <div class="mcard">
             <div class="mimg"><img src="img/menu/aguasaborizada_2.jpg" alt="Aguas saborizadas" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Bebidas / Helados</div>
-              <div class="mtit">Aguas saborizadas</div>
-              <div class="mdesc">Bien frías para acompañar tu pedido, disponibles en dos tamaños.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">500 ml</span><span class="price-val pendiente">Consultar</span></div>
-                <div class="price-row"><span class="price-size">1,5 L</span><span class="price-val pendiente">Consultar</span></div>
-              </div>
+              <div class="mcat">Bebidas / Helados</div><div class="mtit">Aguas saborizadas</div>
+              <div class="mdesc">Bien frías para acompañar tu pedido en 500 ml y 1,5 L.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">500 ml / 1,5 L</span><span class="price-val pendiente">Consultar</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precios%20de%20aguas%20saborizadas." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precios%20de%20aguas%20saborizadas." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1202,16 +896,14 @@
 
         <div class="col-6 mwrap" data-c="bebidas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/talca.jpg" alt="Talca gaseosas 3 litros" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/talca.jpg" alt="Talca 3 litros" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Bebidas</div>
-              <div class="mtit">Talca (3 litros)</div>
-              <div class="mdesc">Gaseosas de 3 litros en sabores cola, naranja y pomelo, ideales para compartir.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">3 L · Cola, naranja y pomelo</span><span class="price-val pendiente">Consultar</span></div>
-              </div>
+              <div class="mcat">Bebidas</div><div class="mtit">Talca (3 litros)</div>
+              <div class="mdesc">Gaseosas de 3 litros en cola, naranja y pomelo.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">3 L</span><span class="price-val pendiente">Consultar</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precio%20de%20Talca%20de%203%20litros." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precio%20de%20Talca%20de%203%20litros." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1220,16 +912,14 @@
 
         <div class="col-6 mwrap" data-c="bebidas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/monster.webp" alt="Latas de Monster" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/monster.webp" alt="Monster" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Bebidas/</div>
-              <div class="mtit">Monster</div>
-              <div class="mdesc">Latas bien frías. Consultá disponibilidad y sabores del día.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Lata</span><span class="price-val pendiente">Consultar</span></div>
-              </div>
+              <div class="mcat">Bebidas</div><div class="mtit">Monster</div>
+              <div class="mdesc">Latas bien frías. Consultá disponibilidad y sabores.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Lata</span><span class="price-val pendiente">Consultar</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precio%20y%20sabores%20de%20Monster." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precio%20de%20Monster." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1238,16 +928,14 @@
 
         <div class="col-6 mwrap" data-c="bebidas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/ternuva.webp" alt="Vino Termidor" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/ternuva.webp" alt="Vino Ternuva" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Bebidas / Helados</div>
-              <div class="mtit">Vino Ternuva</div>
-              <div class="mdesc">Clásico vino de mesa para acompañar tu comida o compartir.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Unidad</span><span class="price-val pendiente">Consultar</span></div>
-              </div>
+              <div class="mcat">Bebidas / Helados</div><div class="mtit">Vino Ternuva</div>
+              <div class="mdesc">Clásico vino de mesa para acompañar tu comida.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Unidad</span><span class="price-val pendiente">Consultar</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precio%20y%20variedades%20de%20Vino%20Termidor." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precio%20de%20Vino%20Ternuva." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1258,16 +946,12 @@
           <div class="mcard">
             <div class="mimg"><img src="img/menu/quilmes.jpg" alt="Cerveza Quilmes" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Bebidas / Helados</div>
-              <div class="mtit">Cerveza Quilmes</div>
-              <div class="mdesc">Bien fría en todas sus presentaciones para acompañar tu pedido.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Botella</span><span class="price-val pendiente">Consultar</span></div>
-                <div class="price-row"><span class="price-size">Lata</span><span class="price-val pendiente">Consultar</span></div>
-                <div class="price-row"><span class="price-size">Latón</span><span class="price-val pendiente">Consultar</span></div>
-              </div>
+              <div class="mcat">Bebidas / Helados</div><div class="mtit">Cerveza Quilmes</div>
+              <div class="mdesc">Bien fría en botella, lata y latón.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Botella / Lata / Latón</span><span class="price-val pendiente">Consultar</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precios%20de%20Cerveza%20Quilmes." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precios%20de%20Cerveza%20Quilmes." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1276,16 +960,14 @@
 
         <div class="col-6 mwrap" data-c="bebidas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/brull.jpg" alt="Cerveza Andes" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/brull.jpg" alt="Super latón Brull" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Bebidas </div>
-              <div class="mtit">Super laton Brull</div>
-              <div class="mdesc">Cerveza bien fría. Consultá variedades y presentaciones disponibles.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Presentaciones</span><span class="price-val pendiente">Consultar</span></div>
-              </div>
+              <div class="mcat">Bebidas</div><div class="mtit">Super latón Brull</div>
+              <div class="mdesc">Cerveza bien fría. Consultá disponibilidad.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Presentaciones</span><span class="price-val pendiente">Consultar</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precios%20y%20variedades%20de%20Cerveza%20Andes." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precios%20de%20Brull." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1294,16 +976,14 @@
 
         <div class="col-6 mwrap" data-c="bebidas">
           <div class="mcard">
-            <div class="mimg"><img src="img/menu/combofernet.jpg" alt="Súper lata de cerveza Brahma" loading="lazy"></div>
+            <div class="mimg"><img src="img/menu/combofernet.jpg" alt="Combo Fernet" loading="lazy"></div>
             <div class="mbody">
-              <div class="mcat">Bebidas </div>
-              <div class="mtit">Combo Fernet </div>
-              <div class="mdesc">Aprobecha el combo de Fernet bien argentino.</div>
-              <div class="mprice-box">
-                <div class="price-row"><span class="price-size">Combo Fernet</span><span class="price-val pendiente">Consultar</span></div>
-              </div>
+              <div class="mcat">Bebidas</div><div class="mtit">Combo Fernet</div>
+              <div class="mdesc">Aprovechá el combo de Fernet.</div>
+              <div class="mprice-box"><div class="price-row"><span class="price-size">Combo Fernet</span><span class="price-val pendiente">Consultar</span></div></div>
               <div class="mfoot">
-                <a class="btn-red" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precio%20de%20la%20s%C3%BAper%20lata%20de%20Cerveza%20Brahma." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <a class="btn-red" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20consultar%20precio%20del%20Combo%20Fernet." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consultar</a>
+                <button type="button" class="btn-copy-mini" onclick="event.stopPropagation(); copiarAlias(this);"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
                 <span class="expand-hint"><i class="fas fa-expand-alt"></i> Ampliar</span>
               </div>
             </div>
@@ -1313,23 +993,26 @@
     </div>
   </section>
 
-  <!-- MODAL DE TARJETA AMPLIADA A TAMAÑO COMPLETO -->
-  <div class="card-lightbox" id="cardLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+  <!-- MODAL TARJETA MENÚ -->
+  <div class="card-lightbox" id="cardLightbox" role="dialog" aria-modal="true">
     <div class="card-lightbox-dialog" id="cardLightboxDialog">
-      <button type="button" class="card-lightbox-close" id="closeLightboxBtn" aria-label="Cerrar tarjeta ampliada">
-        <i class="fas fa-times"></i>
-      </button>
+      <button type="button" class="card-lightbox-close" id="closeLightboxBtn" aria-label="Cerrar"><i class="fas fa-times"></i></button>
       <img src="" alt="" class="card-lightbox-img" id="lightboxImg">
       <div class="card-lightbox-body" id="lightboxBody"></div>
     </div>
   </div>
 
+  <!-- MODAL PANTALLA COMPLETA CARRUSEL NOSOTROS -->
 
 
+  <!-- TOAST ALIAS -->
+  <div class="alias-toast" id="aliasToast">
+    <i class="fas fa-check-circle"></i> <span>¡Alias copiado al portapapeles!</span>
+  </div>
 
-  <!-- UBICACIÓN Y CONTACTO -->
+  <!-- UBICACIÓN -->
   <section id="contact-section">
-    <div class="container">F
+    <div class="container">
       <div class="text-center mb-5" data-aos="fade-up">
         <span class="slbl">Vení a visitarnos</span>
         <h2 class="stitle">Encontrá <span>La Marce</span></h2>
@@ -1340,33 +1023,21 @@
         <div class="col-lg-5" data-aos="fade-right">
           <div class="ctdark">
             <h4>Contacto</h4>
-            <p class="ctsub">Consultanos por el menú, tamaños, precios o para realizar tu pedido.</p>
             <div class="ctitem">
               <div class="cticon"><i class="fas fa-map-marker-alt"></i></div>
-              <a href="#contact-section"></a><div class="ctinfo"><strong>Ubicación</strong><span>Km 8, frente a la Escuela Teniente General Aguirre. Guaymallén / Maipú, Mendoza.</span></div>
-            </div></a>
+              <div class="ctinfo"><strong>Ubicación</strong><span>Km 8, frente a la Escuela Teniente General Aguirre. Guaymallén / Maipú, Mendoza.</span></div>
+            </div>
             <div class="ctitem">
               <div class="cticon"><i class="fab fa-whatsapp"></i></div>
-              <div class="ctinfo"><strong>WhatsApp</strong><span><a href="https://wa.me/5492612048696" target="_blank" rel="noopener">+54 9 261 204-8696</a></span></div>
+              <div class="ctinfo"><strong>WhatsApp</strong><span><a href="https://wa.me/5492612720102" target="_blank" rel="noopener">+54 9 2612 72-0102</a></span></div>
             </div>
-            <div class="ctitem">
-              <div class="cticon"><i class="fas fa-store"></i></div>
-              <div class="ctinfo"><strong>Modalidad</strong><span>Consumo en el local y retiro de pedidos.</span></div>
-            </div>
-            <a class="btn-red mt-3" href="https://wa.me/5492612048696?text=Hola%20La%20Marce%2C%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Escribir por WhatsApp</a>
+            <a class="btn-red mt-3" href="https://wa.me/5492612720102?text=Hola%20La%20Marce%2C%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Escribir por WhatsApp</a>
           </div>
         </div>
         <div class="col-lg-7" data-aos="fade-left">
           <div style="height:100%;min-height:360px;border-radius:18px;overflow:hidden;">
-            <iframe
-              title="Ubicación aproximada de La Marce en Km 8, Mendoza"
-              src="https://www.google.com/maps?q=Escuela+Teniente+General+Aguirre,+Mendoza&output=embed"
-              width="100%" height="100%" style="border:0;min-height:360px;"
-              loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen>
-            </iframe>
+            <iframe title="Ubicación La Marce" src="https://www.google.com/maps?q=Escuela+Teniente+General+Aguirre,+Mendoza&output=embed" width="100%" height="100%" style="border:0;min-height:360px;" loading="lazy" allowfullscreen></iframe>
           </div>
-          <p class="sdesc mt-2">Referencia de ubicación: frente a la Escuela Teniente General Aguirre.</p>
         </div>
       </div>
     </div>
@@ -1381,35 +1052,11 @@
             <img src="img/logo_la_marce.png" alt="Logo de La Marce">
             <div class="fnm mb-0">La <span>Marce</span></div>
           </div>
-          <p class="fdesc">Comidas rápidas y viandas en Km 8, Guaymallén y Maipú. Te esperamos para disfrutar en el local o retirar tu pedido.</p>
-          <div class="fsoc">
-            <a href="https://wa.me/5492612048696" aria-label="WhatsApp de La Marce" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-2">
-          <div class="ftit">Navegación</div>
-          <ul class="flinks ps-0">
-            <li><a href="#hero"><i class="fas fa-chevron-right"></i>Inicio</a></li>
-            <li><a href="#about"><i class="fas fa-chevron-right"></i>Nosotros</a></li>
-            <li><a href="#category"><i class="fas fa-chevron-right"></i>Categorías</a></li>
-            <li><a href="#menu"><i class="fas fa-chevron-right"></i>Menú</a></li>
-            <li><a href="#contact-section"><i class="fas fa-chevron-right"></i>Ubicación</a></li>
-          </ul>
-        </div>
-        <div class="col-sm-6 col-lg-2">
-          <div class="ftit">Nuestro menú</div>
-          <ul class="flinks ps-0">
-            <li><a href="#menu"><i class="fas fa-chevron-right"></i>Pizzas</a></li>
-            <li><a href="#menu"><i class="fas fa-chevron-right"></i>Sándwiches</a></li>
-            <li><a href="#menu"><i class="fas fa-chevron-right"></i>Viandas</a></li>
-            <li><a href="#menu"><i class="fas fa-chevron-right"></i>Papas</a></li>
-            <li><a href="#menu"><i class="fas fa-chevron-right"></i>Empanadas</a></li>
-          </ul>
+          <p class="fdesc">Comidas rápidas y viandas en Km 8, Guaymallén y Maipú.</p>
         </div>
         <div class="col-lg-4">
           <div class="ftit">Visitá La Marce</div>
-          <div class="fci"><div class="fciico"><i class="fas fa-map-marker-alt"></i></div><div class="fciinfo"><strong>Ubicación</strong>Km 8, frente a la Escuela Teniente General Aguirre, Mendoza.</div></div>
-          <div class="fci"><div class="fciico"><i class="fab fa-whatsapp"></i></div><div class="fciinfo"><strong>WhatsApp</strong><a href="https://wa.me/5492612048696" target="_blank" rel="noopener">+54 9 261 204-8696</a></div></div>
+          <div class="fci"><div class="fciico"><i class="fab fa-whatsapp"></i></div><div class="fciinfo"><strong>WhatsApp</strong><a href="https://wa.me/5492612720102" target="_blank" rel="noopener">+54 9 2612 72-0102</a></div></div>
         </div>
       </div>
     </div>
@@ -1417,12 +1064,7 @@
       <div class="container">
         <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
           <p>© 2026 <span>La Marce</span>. Todos los derechos reservados.</p>
-          <p class="mb-0">Desarrollo web y fotografía por <a href="https://danielvidela.github.io/dabre_digital/" target="_blank" rel="noopener" class="mx-0 fw-bold text-success">Dabre Digital – Daniel Videla</a></p>
-        </div>
-        <div class="text-center mt-2">
-          <a href="https://www.linkedin.com/in/daniel-videla-fullstackdeveloper/" target="_blank" rel="noopener" aria-label="LinkedIn de Daniel Videla">LinkedIn</a>
-          <span class="mx-2">·</span>
-          <a href="https://www.instagram.com/dabre.danielv/" target="_blank" rel="noopener" aria-label="Instagram de Dabre Digital">Instagram</a>
+          <p class="mb-0">Desarrollo web y fotografía por <a href="https://danielvidela.github.io/dabre_digital/" target="_blank" rel="noopener" class="fw-bold text-success">Dabre Digital – Daniel Videla</a></p>
         </div>
       </div>
     </div>
@@ -1437,104 +1079,138 @@
   <script src="js/jquery.magnific-popup.min.js"></script>
   <script src="js/main.js"></script>
 
-  <!-- Filtro de categorías + ampliación de tarjeta al hacer clic -->
   <script>
-    
-    document.addEventListener('DOMContentLoaded', function () {
+    // Preloader
+    (function () {
+      var preloader = document.getElementById("marce-preloader");
+      if (!preloader) return;
+      var piezas = preloader.querySelectorAll(".mp-pieza");
+      var logo = document.getElementById("mpLogoCirculo");
+      var barra = document.getElementById("mpBarra");
+      var porcentaje = document.getElementById("mpPorcentaje");
+      var estado = document.getElementById("mpEstado");
+      for (var i = 0; i < piezas.length; i++) {
+        piezas[i].style.transform = "translate(" + (piezas[i].getAttribute("data-x") || 0) + "px, " + (piezas[i].getAttribute("data-y") || 0) + "px) scale(0.5)";
+        (function (idx, espera) { setTimeout(function () { piezas[idx].classList.add("lista"); }, espera); })(i, 180 + i * 180);
+      }
+      setTimeout(function () { if (logo) logo.classList.add("ver"); if (estado) estado.textContent = "LA MARCE"; }, 3000);
+      var inicio = Date.now(), duracion = 6000;
+      var intervalo = setInterval(function () {
+        var avance = Math.min((Date.now() - inicio) / duracion, 1);
+        var num = Math.round(avance * 100);
+        if (barra) barra.style.width = num + "%";
+        if (porcentaje) porcentaje.textContent = num + "%";
+        if (avance >= 1) {
+          clearInterval(intervalo);
+          preloader.classList.add("ocultar");
+          setTimeout(function () { if (preloader.parentNode) preloader.parentNode.removeChild(preloader); }, 650);
+        }
+      }, 50);
+    })();
+
+        // ✏️ ESCRIBÍ TU ALIAS REAL ACÁ:
+    const ALIAS_LA_MARCE = "acebo17.mp";
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const aliasEl = document.getElementById("aliasDisplay");
+      if (aliasEl) aliasEl.textContent = ALIAS_LA_MARCE;
+
+      // Filtros menú
       const filterButtons = document.querySelectorAll('.filtbtn[data-f]');
       const categoryLinks = document.querySelectorAll('.catcard[data-filter]');
       const cards = document.querySelectorAll('#mgrid .mwrap');
-
       function filterMenu(category) {
         cards.forEach(card => {
           const match = category === 'all' || card.dataset.c === category;
           card.hidden = !match;
           card.style.display = match ? '' : 'none';
         });
-        filterButtons.forEach(button => {
-          button.classList.toggle('active', button.dataset.f === category);
-        });
-        if (window.AOS && typeof window.AOS.refresh === 'function') {
-          window.AOS.refresh();
-        }
+        filterButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.f === category));
       }
+      filterButtons.forEach(btn => btn.addEventListener('click', e => { e.preventDefault(); filterMenu(btn.dataset.f); }));
+      categoryLinks.forEach(link => link.addEventListener('click', () => filterMenu(link.dataset.filter)));
 
-      filterButtons.forEach(button => {
-        button.addEventListener('click', (e) => {
-          e.preventDefault();
-          filterMenu(button.dataset.f);
-        });
-      });
-
-      categoryLinks.forEach(link => {
-        link.addEventListener('click', () => {
-          filterMenu(link.dataset.filter);
-        });
-      });
-
-      // Ampliar tarjeta al hacer clic
+      // Lightbox tarjeta menú
       const lightbox = document.getElementById('cardLightbox');
-      const lightboxDialog = document.getElementById('cardLightboxDialog');
       const lightboxImg = document.getElementById('lightboxImg');
       const lightboxBody = document.getElementById('lightboxBody');
       const closeLightboxBtn = document.getElementById('closeLightboxBtn');
-
-      function resetLightboxScroll() {
-        if (lightbox) lightbox.scrollTop = 0;
-        if (lightboxDialog) lightboxDialog.scrollTop = 0;
-      }
-
       function openLightbox(card) {
         const img = card.querySelector('.mimg img');
         const cat = card.querySelector('.mcat')?.textContent || '';
         const title = card.querySelector('.mtit')?.textContent || '';
         const desc = card.querySelector('.mdesc')?.textContent || '';
         const priceBox = card.querySelector('.mprice-box')?.innerHTML || '';
-
         lightboxImg.src = img ? img.src : '';
         lightboxImg.alt = title;
-
         lightboxBody.innerHTML = `
           <div class="mcat">${cat}</div>
-          <div class="mtit" id="lightboxTitle">${title}</div>
+          <div class="mtit">${title}</div>
           <div class="mdesc" style="display:block;">${desc}</div>
           <div class="mprice-box">${priceBox}</div>
+          <button type="button" class="btn-copy-mini mb-2" onclick="copiarAlias(this)"><i class="far fa-copy"></i> <span>Copiar alias</span></button>
           <div class="d-flex justify-content-end mt-2">
             <button type="button" class="filtbtn" id="lightboxCloseSecondary">Cerrar</button>
           </div>
         `;
-
         document.getElementById('lightboxCloseSecondary').addEventListener('click', closeLightbox);
         lightbox.classList.add('is-open');
         document.body.style.overflow = 'hidden';
-
-        resetLightboxScroll();
-        requestAnimationFrame(resetLightboxScroll);
-        setTimeout(resetLightboxScroll, 50);
       }
-
-      function closeLightbox() {
-        lightbox.classList.remove('is-open');
-        document.body.style.overflow = '';
-      }
-
+      function closeLightbox() { lightbox.classList.remove('is-open'); document.body.style.overflow = ''; }
       document.querySelectorAll('#mgrid .mcard').forEach(card => {
-        card.addEventListener('click', function (e) {
-          if (e.target.closest('a')) return;
-          openLightbox(card);
-        });
+        card.addEventListener('click', e => { if (e.target.closest('a, button')) return; openLightbox(card); });
       });
+      if (closeLightboxBtn) closeLightboxBtn.addEventListener('click', closeLightbox);
+      if (lightbox) lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
 
-      closeLightboxBtn.addEventListener('click', closeLightbox);
-      lightbox.addEventListener('click', function (e) {
-        if (e.target === lightbox) closeLightbox();
-      });
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && lightbox.classList.contains('is-open')) {
-          closeLightbox();
-        }
-      });
+      // Carrusel Nosotros con zoom
+      const aboutEl = document.getElementById("aboutSwiper");
+      if (aboutEl && typeof Swiper !== "undefined") {
+        new Swiper("#aboutSwiper", {
+          loop: false,
+          rewind: true,
+          speed: 700,
+          autoplay: { delay: 4200, disableOnInteraction: false },
+          observer: true,
+          observeParents: true,
+          navigation: {
+            nextEl: "#aboutSwiper .swiper-button-next",
+            prevEl: "#aboutSwiper .swiper-button-prev"
+          }
+        });
+      }
     });
+
+    function copiarAlias(btn) {
+      const copiarTexto = (texto) => {
+        if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(texto);
+        const temp = document.createElement("textarea");
+        temp.value = texto;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand("copy");
+        temp.remove();
+        return Promise.resolve();
+      };
+      copiarTexto(ALIAS_LA_MARCE).then(() => {
+        const span = btn.querySelector("span");
+        const icon = btn.querySelector("i");
+        const orig = span ? span.textContent : "Copiar alias";
+        btn.classList.add("copied");
+        if (icon) icon.className = "fas fa-check";
+        if (span) span.textContent = "¡Copiado!";
+        const toast = document.getElementById("aliasToast");
+        if (toast) toast.classList.add("show");
+        setTimeout(() => {
+          btn.classList.remove("copied");
+          if (icon) icon.className = "far fa-copy";
+          if (span) span.textContent = orig;
+        }, 1800);
+        setTimeout(() => { if (toast) toast.classList.remove("show"); }, 2400);
+      });
+    }
   </script>
+
 </body>
 </html>
